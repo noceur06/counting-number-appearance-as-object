@@ -20,3 +20,7 @@ function arrObj(arr) {
 }
 
 console.log(arrObj([1, 1, 1, 2, 2, 3, 4, 5, 6]));
+
+
+// output of this code will be 
+{ '1': 3, '2': 2, '3': 1, '4': 1, '5': 1, '6': 1 }
