@@ -6,6 +6,9 @@
 
 function arrObj(arr) {
   let count = {};
+  let maxNum = 0;
+  let mode;
+
   for (let i = 0; i < arr.length; i++) {
     let key = arr[i];
 
@@ -14,9 +17,14 @@ function arrObj(arr) {
     } else {
       count[key]++;
     }
-  }
 
-  return count;
+    if (count[key] > maxNum) {
+      maxNum = count[key];
+      mode = key;
+    }
+  }
+  console.log(count);
+  return mode;
 }
 
 console.log(arrObj([1, 1, 1, 2, 2, 3, 4, 5, 6]));
