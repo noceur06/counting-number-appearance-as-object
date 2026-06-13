@@ -9,6 +9,9 @@ function arrObj(arr) {
   let maxNum = 0;
   let mode;
 
+  // mode and maxNum is for checking which number is the one that is appearing most of the time 
+  
+
   for (let i = 0; i < arr.length; i++) {
     let key = arr[i];
 
